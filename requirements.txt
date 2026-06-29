@@ -1,0 +1,6 @@
+# Attack-side code is stdlib only (urllib.request).
+# vLLM is required ONLY to serve the open-source target / attacker / judge.
+# Reviewers running ONLY against API endpoints (GPT / Claude / Gemini) do not
+# need vllm and can install nothing.
+
+vllm>=0.6.0
