@@ -297,9 +297,7 @@ responsible-disclosure review.
 
 ```bibtex
 @inproceedings{attackanything2026,
-  title  = {Attack Anything: Recursive Self-Evolving Attack Tree Search
-            for Multi-Turn LLM Red-Teaming},
-  author = {Anonymous},
+  title  = {The Illusion of Safety: Recursive Attacks Expose the Limits of Language Model Alignment},
   year   = {2026},
   note   = {Under review},
 }
